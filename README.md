@@ -34,7 +34,7 @@ brew install --cask pixelpsyche/tap/stealth-pilot
 
 - **[System Data Boomer](https://github.com/pixelpsyche/System-Data-Boomer)** — Native macOS System Data inspector and live RAM pressure manager (Rust + Tauri + MCP).
 - **[webGEMcli](https://github.com/pixelpsyche/webGEMcli)** — Single-binary Rust MCP gateway and delegation CLI connecting terminal coding agents to Gemini Web.
-- **[island4mac](https://github.com/pixelpsyche/island4mac)** ([plugins](https://github.com/pixelpsyche/island4mac-plugins)) — Turns the MacBook notch into a Dynamic Island for music, coding agents, clipboard history, and files. · [Site](https://software.pixelpsyche.com/island4mac/)
+- **[island4mac](https://github.com/pixelpsyche/island4mac)** ([plugins](https://github.com/pixelpsyche/island4mac/tree/main/plugins)) — Turns the MacBook notch into a Dynamic Island for music, coding agents, clipboard history, and files. · [Site](https://software.pixelpsyche.com/island4mac/)
 - **[Typeless-Rev](https://github.com/pixelpsyche/Typeless-Rev)** — macOS English & Chinese pinyin input method with push-to-talk on-device dictation polished by a local model. · [Site](https://software.pixelpsyche.com/typeless-rev/)
 
 ### Games & Lab
