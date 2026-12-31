@@ -18,7 +18,7 @@
 
 ---
 
-I'm **Junyao Shi**, founder of **Pixel Psyche** — an independent software studio focused on OS-level engineering, cross-platform systems, and local-first AI agent infrastructure.
+**Pixel Psyche LLC** is an independent software studio focused on OS-level engineering, cross-platform systems, and local-first AI agent infrastructure.
 
 ### Core Software
 
